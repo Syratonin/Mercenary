@@ -1,0 +1,19 @@
+.glow-box {
+  background-color: #0f0f0f;
+  border: 1px solid rgba(255, 60, 60, 0.35);
+  border-radius: 18px;
+  box-shadow:
+    0 0 8px rgba(255, 0, 0, 0.15),
+    0 0 22px rgba(255, 0, 0, 0.12),
+    0 10px 30px rgba(0, 0, 0, 0.6);
+
+  transition: 0.2s ease;
+}
+
+.glow-box:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 12px rgba(255, 0, 0, 0.25),
+    0 0 30px rgba(255, 0, 0, 0.18),
+    0 14px 40px rgba(0, 0, 0, 0.7);
+}
